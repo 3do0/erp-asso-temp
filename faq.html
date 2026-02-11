@@ -1,0 +1,1113 @@
+<!DOCTYPE html>
+<html dir="rtl" lang="ar">
+
+<head>
+  <meta charset="utf-8" />
+  <meta content="width=device-width, initial-scale=1.0" name="viewport" />
+  <title>الأسئلة الشائعة - جمعية الخير للعمل الإنساني</title>
+  <link href="https://fonts.googleapis.com" rel="preconnect" />
+  <link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect" />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap"
+    rel="stylesheet" />
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            "primary": "#0a66c2",
+            "primary-dark": "#004182",
+            "primary-deeper": "#0c1b2e",
+            "accent": "#00a9a3",
+            "accent-light": "#e6f7f6",
+            "accent-dark": "#008a85",
+            "bg-light": "#fafbfc",
+            "bg-subtle": "#f5f7fa",
+            "bg-navy": "#0f2440",
+            "text-primary": "#1a1d29",
+            "text-secondary": "#5f6c7b",
+            "text-on-dark": "#e8ecf1",
+            "border-color": "#e4e9f0",
+            "gold": "#c9a84c"
+          },
+          fontFamily: {
+            "ipmx": ["IPMX", "IBM Plex Sans Arabic", "Segoe UI", "sans-serif"]
+          },
+        },
+      },
+    }
+  </script>
+  <link rel="stylesheet" href="assets/css/style.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css">
+  <script src="https://cdn.lordicon.com/lordicon.js"></script>
+  <style>
+    [x-cloak] {
+      display: none !important;
+    }
+  </style>
+</head>
+
+<body class="font-ipmx bg-primary-deeper text-white overflow-x-hidden" x-data>
+
+  <!-- Header -->
+  <div class="w-full border-b border-white/10 bg-primary-deeper/95 backdrop-blur-md sticky top-0 z-50">
+    <!-- Top Bar -->
+    <div class="w-full bg-[#081828] border-b border-white/5">
+      <div class="max-w-[1280px] mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="flex items-center justify-between h-10 text-xs">
+          <!-- Right Side: Contact Info -->
+          <div class="hidden sm:flex items-center gap-4 text-text-on-dark/60">
+            <a href="tel:920000000" class="flex items-center gap-1.5 hover:text-accent transition-colors">
+              <i class="fa-solid fa-phone text-accent text-[10px]"></i>
+              <span dir="ltr">920 000 000</span>
+            </a>
+            <a href="mailto:info@alkhair.org.sa" class="flex items-center gap-1.5 hover:text-accent transition-colors">
+              <i class="fa-solid fa-envelope text-accent text-[10px]"></i>
+              <span>info@alkhair.org.sa</span>
+            </a>
+            <a href="https://wa.me/966500000000" target="_blank" class="flex items-center gap-1.5 hover:text-green-400 transition-colors">
+              <i class="fa-brands fa-whatsapp text-green-400 text-sm"></i>
+              <span>واتساب</span>
+            </a>
+          </div>
+          <!-- Left Side: Social + Language -->
+          <div class="flex items-center gap-3 mr-auto">
+            <div class="flex items-center gap-2">
+              <a href="#" class="text-text-on-dark/50 hover:text-accent transition-colors"><i class="fa-brands fa-x-twitter"></i></a>
+              <a href="#" class="text-text-on-dark/50 hover:text-accent transition-colors"><i class="fa-brands fa-instagram"></i></a>
+              <a href="#" class="text-text-on-dark/50 hover:text-accent transition-colors"><i class="fa-brands fa-youtube"></i></a>
+              <a href="#" class="text-text-on-dark/50 hover:text-accent transition-colors"><i class="fa-brands fa-snapchat"></i></a>
+            </div>
+            <div class="w-px h-4 bg-white/10"></div>
+            <button class="text-text-on-dark/50 hover:text-accent transition-colors font-medium">EN</button>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="max-w-[1280px] mx-auto px-4 sm:px-6 lg:px-8">
+      <header class="flex items-center justify-between h-20 gap-4">
+        <!-- Logo Section -->
+        <a href="index.html" class="flex items-center gap-3 shrink-0 hover:opacity-90 transition-opacity">
+          <div
+            class="w-11 h-11 rounded-xl bg-gradient-to-br from-primary to-accent flex items-center justify-center shadow-lg icon-box-animated">
+            <lord-icon src="https://cdn.lordicon.com/ohfmmfhn.json" trigger="hover" colors="primary:#ffffff"
+              style="width:22px;height:22px"></lord-icon>
+          </div>
+          <div class="hidden sm:block">
+            <h2 class="text-white text-lg font-bold leading-tight">جمعية الخير</h2>
+            <p class="text-accent text-[10px] font-medium">للعمل الإنساني</p>
+          </div>
+        </a>
+
+        <!-- Desktop Navigation -->
+        <nav class="hidden lg:flex items-center gap-1">
+          <a class="px-4 py-2 text-white text-sm font-medium hover:text-accent hover:bg-white/5 rounded-lg transition-all"
+            href="index.html">
+            الرئيسية
+          </a>
+          <!-- About Dropdown -->
+          <div class="relative" x-data="{ aboutOpen: false }" @click.outside="aboutOpen = false">
+            <button @click="aboutOpen = !aboutOpen"
+              class="px-4 py-2 text-white text-sm font-medium hover:text-accent hover:bg-white/5 rounded-lg transition-all flex items-center gap-1.5"
+              :class="aboutOpen && 'text-accent bg-white/5'">
+              عن الجمعية
+              <i class="fa-solid fa-chevron-down text-[10px] opacity-60 transition-transform fa-animated"
+                :class="aboutOpen && 'rotate-180'"></i>
+            </button>
+            <div x-show="aboutOpen" x-cloak x-transition:enter="transition ease-out duration-200"
+              x-transition:enter-start="opacity-0 -translate-y-1" x-transition:enter-end="opacity-100 translate-y-0"
+              x-transition:leave="transition ease-in duration-150" x-transition:leave-start="opacity-100 translate-y-0"
+              x-transition:leave-end="opacity-0 -translate-y-1"
+              class="absolute top-full right-0 mt-2 w-56 bg-bg-navy border border-white/10 rounded-xl shadow-2xl py-2">
+              <a href="about.html" class="flex items-center gap-3 px-4 py-2.5 text-sm text-white hover:bg-white/5 transition-colors">
+                <i class="fa-solid fa-building text-accent w-5 text-center fa-animated"></i>
+                <span>من نحن</span>
+              </a>
+              <a href="governance-board.html" class="flex items-center gap-3 px-4 py-2.5 text-sm text-white hover:bg-white/5 transition-colors">
+                <i class="fa-solid fa-users text-accent w-5 text-center fa-animated"></i>
+                <span>مجلس الإدارة</span>
+              </a>
+              <a href="governance-structure.html" class="flex items-center gap-3 px-4 py-2.5 text-sm text-white hover:bg-white/5 transition-colors">
+                <i class="fa-solid fa-sitemap text-accent w-5 text-center fa-animated"></i>
+                <span>الهيكل التنظيمي</span>
+              </a>
+              <a href="partners.html" class="flex items-center gap-3 px-4 py-2.5 text-sm text-white hover:bg-white/5 transition-colors">
+                <i class="fa-solid fa-handshake text-accent w-5 text-center fa-animated"></i>
+                <span>الشركاء والداعمون</span>
+              </a>
+            </div>
+          </div>
+          <a class="px-4 py-2 text-white text-sm font-medium hover:text-accent hover:bg-white/5 rounded-lg transition-all"
+            href="programs.html">البرامج</a>
+          <!-- Store Dropdown -->
+          <div class="relative" x-data="{ storeOpen: false }" @click.outside="storeOpen = false">
+            <button @click="storeOpen = !storeOpen"
+              class="px-4 py-2 text-white text-sm font-medium hover:text-accent hover:bg-white/5 rounded-lg transition-all flex items-center gap-1.5"
+              :class="storeOpen && 'text-accent bg-white/5'">
+              متجر الجمعية
+              <i class="fa-solid fa-chevron-down text-[10px] opacity-60 transition-transform fa-animated"
+                :class="storeOpen && 'rotate-180'"></i>
+            </button>
+            <div x-show="storeOpen" x-cloak x-transition:enter="transition ease-out duration-200"
+              x-transition:enter-start="opacity-0 -translate-y-1" x-transition:enter-end="opacity-100 translate-y-0"
+              x-transition:leave="transition ease-in duration-150" x-transition:leave-start="opacity-100 translate-y-0"
+              x-transition:leave-end="opacity-0 -translate-y-1"
+              class="absolute top-full right-0 mt-2 w-56 bg-bg-navy border border-white/10 rounded-xl shadow-2xl py-2">
+              <a href="store-cases.html"
+                class="flex items-center gap-3 px-4 py-2.5 text-sm text-white hover:bg-white/5 transition-colors">
+                <i class="fa-solid fa-hand-holding-heart text-accent w-5 text-center fa-animated"></i>
+                <span>الحالات الإنسانية</span>
+              </a>
+              <a href="store-sponsorships.html"
+                class="flex items-center gap-3 px-4 py-2.5 text-sm text-white hover:bg-white/5 transition-colors">
+                <i class="fa-solid fa-children text-accent w-5 text-center fa-animated"></i>
+                <span>الكفالات</span>
+              </a>
+              <a href="store-zakat.html"
+                class="flex items-center gap-3 px-4 py-2.5 text-sm text-white hover:bg-white/5 transition-colors">
+                <i class="fa-solid fa-calculator text-accent w-5 text-center fa-animated"></i>
+                <span>حاسبة الزكاة</span>
+              </a>
+              <a href="store-sacrifices.html"
+                class="flex items-center gap-3 px-4 py-2.5 text-sm text-white hover:bg-white/5 transition-colors">
+                <i class="fa-solid fa-cow text-accent w-5 text-center fa-animated"></i>
+                <span>الأضاحي والعقيقة</span>
+              </a>
+              <a href="store-inkind.html"
+                class="flex items-center gap-3 px-4 py-2.5 text-sm text-white hover:bg-white/5 transition-colors">
+                <i class="fa-solid fa-box-open text-accent w-5 text-center fa-animated"></i>
+                <span>التبرعات العينية</span>
+              </a>
+              <a href="store-endowments.html"
+                class="flex items-center gap-3 px-4 py-2.5 text-sm text-white hover:bg-white/5 transition-colors">
+                <i class="fa-solid fa-landmark text-accent w-5 text-center fa-animated"></i>
+                <span>الأوقاف والصدقات</span>
+              </a>
+            </div>
+          </div>
+          <!-- Governance Dropdown -->
+          <div class="relative" x-data="{ govOpen: false }" @click.outside="govOpen = false">
+            <button @click="govOpen = !govOpen"
+              class="px-4 py-2 text-white text-sm font-medium hover:text-accent hover:bg-white/5 rounded-lg transition-all flex items-center gap-1.5"
+              :class="govOpen && 'text-accent bg-white/5'">
+              الحوكمة
+              <i class="fa-solid fa-chevron-down text-[10px] opacity-60 transition-transform fa-animated"
+                :class="govOpen && 'rotate-180'"></i>
+            </button>
+            <div x-show="govOpen" x-cloak x-transition:enter="transition ease-out duration-200"
+              x-transition:enter-start="opacity-0 -translate-y-1" x-transition:enter-end="opacity-100 translate-y-0"
+              x-transition:leave="transition ease-in duration-150" x-transition:leave-start="opacity-100 translate-y-0"
+              x-transition:leave-end="opacity-0 -translate-y-1"
+              class="absolute top-full right-0 mt-2 w-56 bg-bg-navy border border-white/10 rounded-xl shadow-2xl py-2">
+              <a href="governance-board.html"
+                class="flex items-center gap-3 px-4 py-2.5 text-sm text-white hover:bg-white/5 transition-colors">
+                <i class="fa-solid fa-users text-accent w-5 text-center fa-animated"></i>
+                <span>مجلس الإدارة</span>
+              </a>
+              <a href="governance-structure.html"
+                class="flex items-center gap-3 px-4 py-2.5 text-sm text-white hover:bg-white/5 transition-colors">
+                <i class="fa-solid fa-sitemap text-accent w-5 text-center fa-animated"></i>
+                <span>الهيكل التنظيمي</span>
+              </a>
+              <a href="governance-policies.html"
+                class="flex items-center gap-3 px-4 py-2.5 text-sm text-white hover:bg-white/5 transition-colors">
+                <i class="fa-solid fa-gavel text-accent w-5 text-center fa-animated"></i>
+                <span>السياسات واللوائح</span>
+              </a>
+              <a href="governance-reports.html"
+                class="flex items-center gap-3 px-4 py-2.5 text-sm text-white hover:bg-white/5 transition-colors">
+                <i class="fa-solid fa-file-lines text-accent w-5 text-center fa-animated"></i>
+                <span>التقارير المالية</span>
+              </a>
+              <a href="governance-transparency.html"
+                class="flex items-center gap-3 px-4 py-2.5 text-sm text-white hover:bg-white/5 transition-colors">
+                <i class="fa-solid fa-eye text-accent w-5 text-center fa-animated"></i>
+                <span>الشفافية</span>
+              </a>
+            </div>
+          </div>
+          <a class="px-4 py-2 text-white text-sm font-medium hover:text-accent hover:bg-white/5 rounded-lg transition-all"
+            href="news-media.html">الأخبار</a>
+          <a class="px-4 py-2 text-white text-sm font-medium hover:text-accent hover:bg-white/5 rounded-lg transition-all"
+            href="contact.html">تواصل معنا</a>
+        </nav>
+
+        <!-- Mobile/Tablet Controls -->
+        <div class="flex items-center gap-2">
+          <!-- Search -->
+          <div x-data="searchModal">
+            <button @click="openSearch()"
+              class="relative w-10 h-10 flex items-center justify-center text-white hover:text-accent hover:bg-white/5 rounded-lg transition-all">
+              <lord-icon src="https://cdn.lordicon.com/msoeawqm.json" trigger="hover" colors="primary:#ffffff"
+                style="width:24px;height:24px"></lord-icon>
+            </button>
+
+            <!-- Search Modal -->
+            <div x-show="open" x-cloak class="search-modal" :class="{ 'active': open }" style="display: none;"
+              @keydown.escape.window="closeSearch()">
+              <div class="search-modal-backdrop" @click="closeSearch()"></div>
+              <button @click="closeSearch()" class="search-modal-close">
+                <i class="fa-solid fa-xmark fa-animated"></i>
+              </button>
+              <div class="search-modal-content">
+                <h3 class="search-modal-title">ما الذي تبحث عنه؟</h3>
+                <form @submit.prevent="submitSearch()" class="search-modal-input-wrap">
+                  <lord-icon src="https://cdn.lordicon.com/msoeawqm.json" trigger="loop" delay="2000"
+                    colors="primary:#00a9a3" style="width:22px;height:22px"></lord-icon>
+                  <input x-ref="searchInput" x-model="query" type="text" placeholder="ادخل كلمة البحث" autocomplete="off">
+                </form>
+              </div>
+            </div>
+          </div>
+
+          <!-- Donation Cart -->
+          <a href="cart.html"
+            class="relative w-10 h-10 flex items-center justify-center text-white hover:text-accent hover:bg-white/5 rounded-lg transition-all group">
+            <i class="fa-solid fa-cart-shopping text-lg fa-animated"></i>
+            <!-- Badge -->
+            <span
+              class="absolute -top-1 -right-1 w-5 h-5 bg-accent text-white text-[10px] font-bold rounded-full flex items-center justify-center group-hover:scale-110 transition-transform"
+              x-text="$store.cart.count" x-show="$store.cart.count > 0">
+            </span>
+          </a>
+
+          <!-- User Account -->
+          <div class="hidden md:flex items-center gap-2">
+            <button
+              class="relative group w-10 h-10 flex items-center justify-center text-white hover:text-accent hover:bg-white/5 rounded-lg transition-all">
+              <lord-icon src="https://cdn.lordicon.com/bhfjfgqz.json" trigger="hover" colors="primary:#ffffff"
+                style="width:24px;height:24px"></lord-icon>
+              <!-- Dropdown -->
+              <div
+                class="absolute top-full left-0 mt-2 w-48 bg-bg-navy border border-white/10 rounded-xl shadow-2xl py-2 opacity-0 invisible group-hover:opacity-100 group-hover:visible transition-all pointer-events-none group-hover:pointer-events-auto">
+                <a href="#"
+                  class="flex items-center gap-3 px-4 py-2.5 text-sm text-white hover:bg-white/5 transition-colors">
+                  <i class="fa-solid fa-right-to-bracket text-accent fa-animated"></i>
+                  <span>تسجيل الدخول</span>
+                </a>
+                <a href="#"
+                  class="flex items-center gap-3 px-4 py-2.5 text-sm text-white hover:bg-white/5 transition-colors">
+                  <lord-icon src="https://cdn.lordicon.com/bhfjfgqz.json" trigger="hover" colors="primary:#00a9a3"
+                    style="width:18px;height:18px" class="nav-lord-icon"></lord-icon>
+                  <span>إنشاء حساب</span>
+                </a>
+                <div class="border-t border-white/10 my-1"></div>
+                <a href="#"
+                  class="flex items-center gap-3 px-4 py-2.5 text-sm text-gray-400 hover:bg-white/5 hover:text-white transition-colors">
+                  <lord-icon src="https://cdn.lordicon.com/vdjwmfqs.json" trigger="hover" colors="primary:#00a9a3"
+                    style="width:18px;height:18px" class="nav-lord-icon"></lord-icon>
+                  <span>تبرعاتي</span>
+                </a>
+              </div>
+            </button>
+          </div>
+
+          <!-- Mobile Menu Toggle -->
+          <button @click="$store.menu.toggle()"
+            class="lg:hidden w-10 h-10 flex items-center justify-center text-white hover:text-accent hover:bg-white/5 rounded-lg transition-all">
+            <i class="fa-solid fa-bars text-xl"></i>
+          </button>
+        </div>
+      </header>
+    </div>
+  </div>
+
+  <!-- Page Hero -->
+  <section class="pt-28 pb-12 bg-gradient-to-b from-primary-deeper via-bg-navy to-primary-deeper relative overflow-hidden">
+    <div class="absolute inset-0 opacity-5 islamic-pattern-bg"></div>
+    <div class="max-w-[1280px] mx-auto px-4 sm:px-6 lg:px-8 text-center relative">
+      <div class="w-16 h-16 bg-accent/10 rounded-2xl flex items-center justify-center mx-auto mb-4">
+        <i class="fa-solid fa-circle-question text-accent text-2xl"></i>
+      </div>
+      <h1 class="text-3xl md:text-4xl font-bold text-white mb-3">الأسئلة الشائعة</h1>
+      <p class="text-text-on-dark/60 max-w-xl mx-auto">إجابات على أكثر الأسئلة تكراراً</p>
+      <nav class="mt-6 flex items-center justify-center gap-2 text-xs text-text-on-dark/40">
+        <a href="index.html" class="hover:text-accent transition-colors">الرئيسية</a>
+        <i class="fa-solid fa-chevron-left text-[8px]"></i>
+        <span class="text-accent">الأسئلة الشائعة</span>
+      </nav>
+    </div>
+  </section>
+
+  <!-- FAQ Section -->
+  <section class="py-16">
+    <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+
+      <!-- FAQ Accordion -->
+      <div x-data="{ activeQ: null }" class="space-y-3">
+
+        <!-- التبرعات (4 أسئلة) -->
+        <div class="mb-8">
+          <div class="flex items-center gap-3 mb-4">
+            <div class="w-10 h-10 bg-accent/10 rounded-xl flex items-center justify-center">
+              <i class="fa-solid fa-hand-holding-heart text-accent"></i>
+            </div>
+            <h2 class="text-xl font-bold text-white">التبرعات</h2>
+          </div>
+
+          <!-- Q1 -->
+          <div class="bg-bg-navy border border-white/10 rounded-xl overflow-hidden mb-3">
+            <button @click="activeQ = activeQ === 1 ? null : 1" class="w-full flex items-center justify-between p-5 text-right hover:bg-white/5 transition-colors">
+              <span class="font-bold text-white text-sm">كيف أتبرع إلكترونياً؟</span>
+              <i class="fa-solid fa-chevron-down text-accent text-xs transition-transform" :class="activeQ === 1 && 'rotate-180'"></i>
+            </button>
+            <div x-show="activeQ === 1" x-cloak x-transition class="px-5 pb-5 text-text-on-dark/60 text-sm leading-relaxed border-t border-white/5 pt-4">
+              يمكنكم التبرع بسهولة عبر موقعنا الإلكتروني باختيار المشروع أو البرنامج الذي تودون دعمه، تحديد المبلغ، ثم إتمام عملية الدفع باستخدام إحدى وسائل الدفع المتاحة (مدى، فيزا، ماستركارد، أبل باي، STC Pay). ستصلكم رسالة تأكيد وإيصال إلكتروني فوراً.
+            </div>
+          </div>
+
+          <!-- Q2 -->
+          <div class="bg-bg-navy border border-white/10 rounded-xl overflow-hidden mb-3">
+            <button @click="activeQ = activeQ === 2 ? null : 2" class="w-full flex items-center justify-between p-5 text-right hover:bg-white/5 transition-colors">
+              <span class="font-bold text-white text-sm">هل أحصل على إيصال استلام؟</span>
+              <i class="fa-solid fa-chevron-down text-accent text-xs transition-transform" :class="activeQ === 2 && 'rotate-180'"></i>
+            </button>
+            <div x-show="activeQ === 2" x-cloak x-transition class="px-5 pb-5 text-text-on-dark/60 text-sm leading-relaxed border-t border-white/5 pt-4">
+              نعم، يتم إصدار إيصال إلكتروني فوري لكل تبرع ويُرسل إليكم على بريدكم الإلكتروني أو رقم جوالكم. يمكنكم أيضاً تحميل الإيصال من حسابكم على الموقع في أي وقت.
+            </div>
+          </div>
+
+          <!-- Q3 -->
+          <div class="bg-bg-navy border border-white/10 rounded-xl overflow-hidden mb-3">
+            <button @click="activeQ = activeQ === 3 ? null : 3" class="w-full flex items-center justify-between p-5 text-right hover:bg-white/5 transition-colors">
+              <span class="font-bold text-white text-sm">هل يمكنني تحديد مصرف تبرعي؟</span>
+              <i class="fa-solid fa-chevron-down text-accent text-xs transition-transform" :class="activeQ === 3 && 'rotate-180'"></i>
+            </button>
+            <div x-show="activeQ === 3" x-cloak x-transition class="px-5 pb-5 text-text-on-dark/60 text-sm leading-relaxed border-t border-white/5 pt-4">
+              نعم، يمكنكم اختيار البرنامج أو المشروع المحدد الذي تودون دعمه. كما يمكنكم اختيار "تبرع عام" لتترك للجمعية صرف التبرع في المجال الأكثر احتياجاً.
+            </div>
+          </div>
+
+          <!-- Q4 -->
+          <div class="bg-bg-navy border border-white/10 rounded-xl overflow-hidden">
+            <button @click="activeQ = activeQ === 4 ? null : 4" class="w-full flex items-center justify-between p-5 text-right hover:bg-white/5 transition-colors">
+              <span class="font-bold text-white text-sm">ما وسائل الدفع المتاحة؟</span>
+              <i class="fa-solid fa-chevron-down text-accent text-xs transition-transform" :class="activeQ === 4 && 'rotate-180'"></i>
+            </button>
+            <div x-show="activeQ === 4" x-cloak x-transition class="px-5 pb-5 text-text-on-dark/60 text-sm leading-relaxed border-t border-white/5 pt-4">
+              نوفر عدة وسائل دفع آمنة: مدى، فيزا، ماستركارد، أبل باي، STC Pay، التحويل البنكي المباشر، ونظام سداد. جميع المعاملات محمية بتشفير SSL.
+            </div>
+          </div>
+        </div>
+
+        <!-- الكفالات (3 أسئلة) -->
+        <div class="mb-8">
+          <div class="flex items-center gap-3 mb-4">
+            <div class="w-10 h-10 bg-accent/10 rounded-xl flex items-center justify-center">
+              <i class="fa-solid fa-children text-accent"></i>
+            </div>
+            <h2 class="text-xl font-bold text-white">الكفالات</h2>
+          </div>
+
+          <!-- Q5 -->
+          <div class="bg-bg-navy border border-white/10 rounded-xl overflow-hidden mb-3">
+            <button @click="activeQ = activeQ === 5 ? null : 5" class="w-full flex items-center justify-between p-5 text-right hover:bg-white/5 transition-colors">
+              <span class="font-bold text-white text-sm">كم تكلفة كفالة يتيم؟</span>
+              <i class="fa-solid fa-chevron-down text-accent text-xs transition-transform" :class="activeQ === 5 && 'rotate-180'"></i>
+            </button>
+            <div x-show="activeQ === 5" x-cloak x-transition class="px-5 pb-5 text-text-on-dark/60 text-sm leading-relaxed border-t border-white/5 pt-4">
+              تبلغ تكلفة كفالة اليتيم 300 ريال شهرياً. تشمل الكفالة توفير السكن، التعليم، الرعاية الصحية، الدعم النفسي والاجتماعي، والمصروف الشهري.
+            </div>
+          </div>
+
+          <!-- Q6 -->
+          <div class="bg-bg-navy border border-white/10 rounded-xl overflow-hidden mb-3">
+            <button @click="activeQ = activeQ === 6 ? null : 6" class="w-full flex items-center justify-between p-5 text-right hover:bg-white/5 transition-colors">
+              <span class="font-bold text-white text-sm">هل أتواصل مع اليتيم المكفول؟</span>
+              <i class="fa-solid fa-chevron-down text-accent text-xs transition-transform" :class="activeQ === 6 && 'rotate-180'"></i>
+            </button>
+            <div x-show="activeQ === 6" x-cloak x-transition class="px-5 pb-5 text-text-on-dark/60 text-sm leading-relaxed border-t border-white/5 pt-4">
+              نرسل تقارير دورية (كل 6 أشهر) عن حالة اليتيم المكفول، تطوره الدراسي، وحالته الصحية. التواصل المباشر يخضع لشروط معينة لحماية خصوصية الأيتام.
+            </div>
+          </div>
+
+          <!-- Q7 -->
+          <div class="bg-bg-navy border border-white/10 rounded-xl overflow-hidden">
+            <button @click="activeQ = activeQ === 7 ? null : 7" class="w-full flex items-center justify-between p-5 text-right hover:bg-white/5 transition-colors">
+              <span class="font-bold text-white text-sm">ما أنواع الكفالات المتاحة؟</span>
+              <i class="fa-solid fa-chevron-down text-accent text-xs transition-transform" :class="activeQ === 7 && 'rotate-180'"></i>
+            </button>
+            <div x-show="activeQ === 7" x-cloak x-transition class="px-5 pb-5 text-text-on-dark/60 text-sm leading-relaxed border-t border-white/5 pt-4">
+              نوفر عدة أنواع من الكفالات: كفالة يتيم (300 ر.س/شهرياً)، كفالة أسرة (500 ر.س/شهرياً)، كفالة طالب علم (200 ر.س/شهرياً)، وكفالة أرملة (400 ر.س/شهرياً).
+            </div>
+          </div>
+        </div>
+
+        <!-- التطوع (3 أسئلة) -->
+        <div class="mb-8">
+          <div class="flex items-center gap-3 mb-4">
+            <div class="w-10 h-10 bg-accent/10 rounded-xl flex items-center justify-center">
+              <i class="fa-solid fa-hand-holding-heart text-accent"></i>
+            </div>
+            <h2 class="text-xl font-bold text-white">التطوع</h2>
+          </div>
+
+          <!-- Q8 -->
+          <div class="bg-bg-navy border border-white/10 rounded-xl overflow-hidden mb-3">
+            <button @click="activeQ = activeQ === 8 ? null : 8" class="w-full flex items-center justify-between p-5 text-right hover:bg-white/5 transition-colors">
+              <span class="font-bold text-white text-sm">كيف أسجل كمتطوع؟</span>
+              <i class="fa-solid fa-chevron-down text-accent text-xs transition-transform" :class="activeQ === 8 && 'rotate-180'"></i>
+            </button>
+            <div x-show="activeQ === 8" x-cloak x-transition class="px-5 pb-5 text-text-on-dark/60 text-sm leading-relaxed border-t border-white/5 pt-4">
+              يمكنكم التسجيل من خلال صفحة التطوع على موقعنا وتعبئة نموذج التسجيل. سيتم التواصل معكم خلال 5-7 أيام عمل لتحديد مجالات التطوع المناسبة وجدولة الدورات التدريبية.
+            </div>
+          </div>
+
+          <!-- Q9 -->
+          <div class="bg-bg-navy border border-white/10 rounded-xl overflow-hidden mb-3">
+            <button @click="activeQ = activeQ === 9 ? null : 9" class="w-full flex items-center justify-between p-5 text-right hover:bg-white/5 transition-colors">
+              <span class="font-bold text-white text-sm">ما مجالات التطوع المتاحة؟</span>
+              <i class="fa-solid fa-chevron-down text-accent text-xs transition-transform" :class="activeQ === 9 && 'rotate-180'"></i>
+            </button>
+            <div x-show="activeQ === 9" x-cloak x-transition class="px-5 pb-5 text-text-on-dark/60 text-sm leading-relaxed border-t border-white/5 pt-4">
+              نوفر فرص تطوع في مجالات متعددة: العمل الإداري، العمل الميداني، الدعم التقني، الإنتاج الإعلامي، التعليم والتدريب، الخدمات الطبية، العمل الاجتماعي، اللوجستيات، التصميم، والاستشارات القانونية.
+            </div>
+          </div>
+
+          <!-- Q10 -->
+          <div class="bg-bg-navy border border-white/10 rounded-xl overflow-hidden">
+            <button @click="activeQ = activeQ === 10 ? null : 10" class="w-full flex items-center justify-between p-5 text-right hover:bg-white/5 transition-colors">
+              <span class="font-bold text-white text-sm">هل أحصل على شهادة تطوع؟</span>
+              <i class="fa-solid fa-chevron-down text-accent text-xs transition-transform" :class="activeQ === 10 && 'rotate-180'"></i>
+            </button>
+            <div x-show="activeQ === 10" x-cloak x-transition class="px-5 pb-5 text-text-on-dark/60 text-sm leading-relaxed border-t border-white/5 pt-4">
+              نعم، نُصدر شهادات تطوع معتمدة من الجمعية لجميع المتطوعين الذين يكملون 40 ساعة تطوعية على الأقل. الشهادة موثقة ومعتمدة ويمكن إضافتها للسيرة الذاتية.
+            </div>
+          </div>
+        </div>
+
+        <!-- المستفيدين (3 أسئلة) -->
+        <div class="mb-8">
+          <div class="flex items-center gap-3 mb-4">
+            <div class="w-10 h-10 bg-accent/10 rounded-xl flex items-center justify-center">
+              <i class="fa-solid fa-users text-accent"></i>
+            </div>
+            <h2 class="text-xl font-bold text-white">المستفيدين</h2>
+          </div>
+
+          <!-- Q11 -->
+          <div class="bg-bg-navy border border-white/10 rounded-xl overflow-hidden mb-3">
+            <button @click="activeQ = activeQ === 11 ? null : 11" class="w-full flex items-center justify-between p-5 text-right hover:bg-white/5 transition-colors">
+              <span class="font-bold text-white text-sm">كيف أتقدم بطلب مساعدة؟</span>
+              <i class="fa-solid fa-chevron-down text-accent text-xs transition-transform" :class="activeQ === 11 && 'rotate-180'"></i>
+            </button>
+            <div x-show="activeQ === 11" x-cloak x-transition class="px-5 pb-5 text-text-on-dark/60 text-sm leading-relaxed border-t border-white/5 pt-4">
+              يمكنكم تقديم طلب المساعدة من خلال صفحة المستفيدين على موقعنا وتعبئة النموذج الإلكتروني مع إرفاق المستندات المطلوبة. أو زيارة مقر الجمعية مباشرة.
+            </div>
+          </div>
+
+          <!-- Q12 -->
+          <div class="bg-bg-navy border border-white/10 rounded-xl overflow-hidden mb-3">
+            <button @click="activeQ = activeQ === 12 ? null : 12" class="w-full flex items-center justify-between p-5 text-right hover:bg-white/5 transition-colors">
+              <span class="font-bold text-white text-sm">ما الأوراق المطلوبة للاستفادة؟</span>
+              <i class="fa-solid fa-chevron-down text-accent text-xs transition-transform" :class="activeQ === 12 && 'rotate-180'"></i>
+            </button>
+            <div x-show="activeQ === 12" x-cloak x-transition class="px-5 pb-5 text-text-on-dark/60 text-sm leading-relaxed border-t border-white/5 pt-4">
+              المستندات المطلوبة: صورة من الهوية الوطنية أو الإقامة، سجل الأسرة، إثبات الدخل (أو عدم وجود دخل)، إثبات السكن، والتقارير الطبية (في حالات المساعدة الطبية).
+            </div>
+          </div>
+
+          <!-- Q13 -->
+          <div class="bg-bg-navy border border-white/10 rounded-xl overflow-hidden">
+            <button @click="activeQ = activeQ === 13 ? null : 13" class="w-full flex items-center justify-between p-5 text-right hover:bg-white/5 transition-colors">
+              <span class="font-bold text-white text-sm">كم تستغرق دراسة الطلب؟</span>
+              <i class="fa-solid fa-chevron-down text-accent text-xs transition-transform" :class="activeQ === 13 && 'rotate-180'"></i>
+            </button>
+            <div x-show="activeQ === 13" x-cloak x-transition class="px-5 pb-5 text-text-on-dark/60 text-sm leading-relaxed border-t border-white/5 pt-4">
+              عادة تستغرق دراسة الطلب من 5 إلى 10 أيام عمل. في الحالات العاجلة، نسعى لتسريع الإجراءات. سيتم إشعاركم بنتيجة الدراسة عبر الهاتف أو البريد الإلكتروني.
+            </div>
+          </div>
+        </div>
+
+        <!-- الزكاة (3 أسئلة) -->
+        <div class="mb-8">
+          <div class="flex items-center gap-3 mb-4">
+            <div class="w-10 h-10 bg-accent/10 rounded-xl flex items-center justify-center">
+              <i class="fa-solid fa-calculator text-accent"></i>
+            </div>
+            <h2 class="text-xl font-bold text-white">الزكاة</h2>
+          </div>
+
+          <!-- Q14 -->
+          <div class="bg-bg-navy border border-white/10 rounded-xl overflow-hidden mb-3">
+            <button @click="activeQ = activeQ === 14 ? null : 14" class="w-full flex items-center justify-between p-5 text-right hover:bg-white/5 transition-colors">
+              <span class="font-bold text-white text-sm">كيف أحسب زكاتي؟</span>
+              <i class="fa-solid fa-chevron-down text-accent text-xs transition-transform" :class="activeQ === 14 && 'rotate-180'"></i>
+            </button>
+            <div x-show="activeQ === 14" x-cloak x-transition class="px-5 pb-5 text-text-on-dark/60 text-sm leading-relaxed border-t border-white/5 pt-4">
+              يمكنكم استخدام حاسبة الزكاة الإلكترونية على موقعنا. أدخلوا قيمة أموالكم (نقد، ذهب، فضة، أسهم، عقارات استثمارية) وستحسب لكم الزكاة تلقائياً بنسبة 2.5%.
+            </div>
+          </div>
+
+          <!-- Q15 -->
+          <div class="bg-bg-navy border border-white/10 rounded-xl overflow-hidden mb-3">
+            <button @click="activeQ = activeQ === 15 ? null : 15" class="w-full flex items-center justify-between p-5 text-right hover:bg-white/5 transition-colors">
+              <span class="font-bold text-white text-sm">ما هو نصاب الزكاة؟</span>
+              <i class="fa-solid fa-chevron-down text-accent text-xs transition-transform" :class="activeQ === 15 && 'rotate-180'"></i>
+            </button>
+            <div x-show="activeQ === 15" x-cloak x-transition class="px-5 pb-5 text-text-on-dark/60 text-sm leading-relaxed border-t border-white/5 pt-4">
+              نصاب الزكاة هو ما يعادل 85 غراماً من الذهب الخالص أو 595 غراماً من الفضة. بالريال السعودي، يتم تحديثه دورياً حسب أسعار السوق (حالياً تقريباً 15,000 ريال).
+            </div>
+          </div>
+
+          <!-- Q16 -->
+          <div class="bg-bg-navy border border-white/10 rounded-xl overflow-hidden">
+            <button @click="activeQ = activeQ === 16 ? null : 16" class="w-full flex items-center justify-between p-5 text-right hover:bg-white/5 transition-colors">
+              <span class="font-bold text-white text-sm">هل يمكنني دفع زكاتي عبر الموقع؟</span>
+              <i class="fa-solid fa-chevron-down text-accent text-xs transition-transform" :class="activeQ === 16 && 'rotate-180'"></i>
+            </button>
+            <div x-show="activeQ === 16" x-cloak x-transition class="px-5 pb-5 text-text-on-dark/60 text-sm leading-relaxed border-t border-white/5 pt-4">
+              نعم، يمكنكم دفع الزكاة إلكترونياً عبر صفحة حاسبة الزكاة. بعد حساب المبلغ، اضغطوا على "دفع الزكاة" واختاروا وسيلة الدفع المناسبة. ستحصلون على إيصال فوري.
+            </div>
+          </div>
+        </div>
+
+        <!-- عام (4 أسئلة) -->
+        <div class="mb-8">
+          <div class="flex items-center gap-3 mb-4">
+            <div class="w-10 h-10 bg-accent/10 rounded-xl flex items-center justify-center">
+              <i class="fa-solid fa-circle-info text-accent"></i>
+            </div>
+            <h2 class="text-xl font-bold text-white">عام</h2>
+          </div>
+
+          <!-- Q17 -->
+          <div class="bg-bg-navy border border-white/10 rounded-xl overflow-hidden mb-3">
+            <button @click="activeQ = activeQ === 17 ? null : 17" class="w-full flex items-center justify-between p-5 text-right hover:bg-white/5 transition-colors">
+              <span class="font-bold text-white text-sm">هل الجمعية مرخصة رسمياً؟</span>
+              <i class="fa-solid fa-chevron-down text-accent text-xs transition-transform" :class="activeQ === 17 && 'rotate-180'"></i>
+            </button>
+            <div x-show="activeQ === 17" x-cloak x-transition class="px-5 pb-5 text-text-on-dark/60 text-sm leading-relaxed border-t border-white/5 pt-4">
+              نعم، الجمعية مرخصة من وزارة الموارد البشرية والتنمية الاجتماعية (ترخيص رقم XXXX) ومسجلة في المركز الوطني للقطاع غير الربحي (NCNP). لدينا أيضاً تصريح رسمي لجمع التبرعات.
+            </div>
+          </div>
+
+          <!-- Q18 -->
+          <div class="bg-bg-navy border border-white/10 rounded-xl overflow-hidden mb-3">
+            <button @click="activeQ = activeQ === 18 ? null : 18" class="w-full flex items-center justify-between p-5 text-right hover:bg-white/5 transition-colors">
+              <span class="font-bold text-white text-sm">كيف أتواصل مع الجمعية؟</span>
+              <i class="fa-solid fa-chevron-down text-accent text-xs transition-transform" :class="activeQ === 18 && 'rotate-180'"></i>
+            </button>
+            <div x-show="activeQ === 18" x-cloak x-transition class="px-5 pb-5 text-text-on-dark/60 text-sm leading-relaxed border-t border-white/5 pt-4">
+              يمكنكم التواصل معنا عبر: الهاتف الموحد 920000000، البريد الإلكتروني info@alkhair.org.sa، واتساب 0500000000، أو زيارة مقرنا الرئيسي في الرياض (طريق الملك فهد).
+            </div>
+          </div>
+
+          <!-- Q19 -->
+          <div class="bg-bg-navy border border-white/10 rounded-xl overflow-hidden mb-3">
+            <button @click="activeQ = activeQ === 19 ? null : 19" class="w-full flex items-center justify-between p-5 text-right hover:bg-white/5 transition-colors">
+              <span class="font-bold text-white text-sm">هل يوجد فروع للجمعية في مناطق أخرى؟</span>
+              <i class="fa-solid fa-chevron-down text-accent text-xs transition-transform" :class="activeQ === 19 && 'rotate-180'"></i>
+            </button>
+            <div x-show="activeQ === 19" x-cloak x-transition class="px-5 pb-5 text-text-on-dark/60 text-sm leading-relaxed border-t border-white/5 pt-4">
+              نعم، لدينا فروع في عدة مناطق: الرياض (المقر الرئيسي)، جدة، الدمام، أبها، تبوك، والمدينة المنورة. يمكنكم زيارة صفحة "فروعنا" للحصول على العناوين وأرقام التواصل الكاملة.
+            </div>
+          </div>
+
+          <!-- Q20 -->
+          <div class="bg-bg-navy border border-white/10 rounded-xl overflow-hidden">
+            <button @click="activeQ = activeQ === 20 ? null : 20" class="w-full flex items-center justify-between p-5 text-right hover:bg-white/5 transition-colors">
+              <span class="font-bold text-white text-sm">أين أجد التقارير المالية للجمعية؟</span>
+              <i class="fa-solid fa-chevron-down text-accent text-xs transition-transform" :class="activeQ === 20 && 'rotate-180'"></i>
+            </button>
+            <div x-show="activeQ === 20" x-cloak x-transition class="px-5 pb-5 text-text-on-dark/60 text-sm leading-relaxed border-t border-white/5 pt-4">
+              جميع تقاريرنا المالية السنوية والمراجعة من مدقق خارجي متاحة في قسم "الحوكمة والتقارير" على موقعنا. نلتزم بأعلى معايير الشفافية والإفصاح.
+            </div>
+          </div>
+        </div>
+
+      </div>
+
+      <!-- CTA Section -->
+      <div class="mt-12 bg-gradient-to-l from-primary to-primary-dark rounded-2xl p-8 text-center relative overflow-hidden">
+        <div class="absolute inset-0 opacity-5 islamic-pattern-bg"></div>
+        <div class="relative">
+          <h3 class="text-xl font-bold text-white mb-3">لم تجد إجابتك؟</h3>
+          <p class="text-white/70 mb-6">تواصل معنا وسنكون سعداء بمساعدتك</p>
+          <a href="contact.html" class="inline-flex items-center gap-2 bg-accent text-white font-bold px-6 py-3 rounded-xl hover:bg-accent-dark transition-all">
+            <i class="fa-solid fa-envelope"></i>
+            تواصل معنا
+          </a>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="bg-bg-navy border-t border-white/10">
+    <div class="w-full max-w-[1280px] mx-auto px-4 sm:px-6 lg:px-8 py-12">
+      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-10">
+        <div class="flex flex-col gap-4">
+          <div class="flex items-center gap-3 text-white">
+            <div
+              class="w-8 h-8 rounded-lg bg-gradient-to-br from-primary to-accent flex items-center justify-center icon-box-animated">
+              <lord-icon src="https://cdn.lordicon.com/ohfmmfhn.json" trigger="hover" colors="primary:#ffffff"
+                style="width:16px;height:16px"></lord-icon>
+            </div>
+            <h3 class="text-xl font-bold">جمعية الخير</h3>
+          </div>
+          <p class="text-text-on-dark/70 text-sm leading-relaxed">
+            مؤسسة خيرية سعودية مرخّصة تعمل على تقديم العون الإنساني بشفافية واحتراف.
+          </p>
+        </div>
+
+        <div>
+          <h3 class="text-white font-bold mb-4 text-lg">روابط سريعة</h3>
+          <ul class="space-y-2">
+            <li><a href="about.html" class="text-text-on-dark/70 hover:text-accent transition-colors text-sm">عن الجمعية</a></li>
+            <li><a href="programs.html" class="text-text-on-dark/70 hover:text-accent transition-colors text-sm">البرامج</a></li>
+            <li><a href="store-cases.html" class="text-text-on-dark/70 hover:text-accent transition-colors text-sm">متجر الجمعية</a></li>
+            <li><a href="governance-board.html" class="text-text-on-dark/70 hover:text-accent transition-colors text-sm">الحوكمة</a></li>
+            <li><a href="volunteer.html" class="text-text-on-dark/70 hover:text-accent transition-colors text-sm">التطوع</a></li>
+            <li><a href="faq.html" class="text-text-on-dark/70 hover:text-accent transition-colors text-sm">الأسئلة الشائعة</a></li>
+            <li><a href="news-media.html" class="text-text-on-dark/70 hover:text-accent transition-colors text-sm">الأخبار</a></li>
+            <li><a href="contact.html" class="text-text-on-dark/70 hover:text-accent transition-colors text-sm">تواصل معنا</a></li>
+          </ul>
+        </div>
+
+        <div class="flex flex-col gap-4">
+          <h4 class="text-white font-bold text-lg">تواصل معنا</h4>
+          <ul class="flex flex-col gap-3">
+            <li class="flex items-center gap-2 text-text-on-dark/70 text-sm">
+              <lord-icon src="https://cdn.lordicon.com/surcxhka.json" trigger="hover" colors="primary:#00a9a3"
+                style="width:20px;height:20px"></lord-icon>
+              <span>الرياض، المملكة العربية السعودية</span>
+            </li>
+            <li class="flex items-center gap-2 text-text-on-dark/70 text-sm">
+              <i class="fa-solid fa-phone text-accent text-sm fa-animated"></i>
+              <span dir="ltr">+966 XX XXX XXXX</span>
+            </li>
+            <li class="flex items-center gap-2 text-text-on-dark/70 text-sm">
+              <i class="fa-solid fa-envelope text-accent text-sm fa-animated"></i>
+              <span>info@alkhair.org.sa</span>
+            </li>
+          </ul>
+        </div>
+
+        <div class="flex flex-col gap-4">
+          <h4 class="text-white font-bold text-lg">النشرة البريدية</h4>
+          <p class="text-text-on-dark/70 text-sm">اشترك ليصلك كل جديد عن أنشطتنا.</p>
+          <div class="flex gap-2">
+            <input
+              class="bg-primary-deeper border border-white/10 text-white text-sm rounded-lg px-3 py-2 w-full focus:ring-1 focus:ring-accent focus:border-accent"
+              placeholder="بريدك الإلكتروني" type="email" />
+            <button class="bg-accent text-white p-2 rounded-lg hover:bg-accent-dark transition-colors">
+              <i class="fa-solid fa-paper-plane fa-animated"></i>
+            </button>
+          </div>
+        </div>
+      </div>
+
+      <!-- Trust Bar -->
+      <div class="border-t border-white/10 py-8">
+        <div class="flex flex-col lg:flex-row items-center justify-between gap-8">
+          <!-- الجهات الحكومية والشعارات الرسمية -->
+          <div class="flex flex-col sm:flex-row items-center gap-6">
+            <div class="flex items-center gap-4">
+              <!-- رؤية 2030 -->
+              <div class="bg-white/5 p-3 rounded-lg backdrop-blur-sm hover:bg-white/10 transition-all">
+                <img src="assets/images/logos/government/vision2030.png" alt="رؤية 2030" class="h-12 w-auto object-contain" onerror="this.style.display='none'">
+              </div>
+              <!-- نوى -->
+              <div class="bg-white/5 p-3 rounded-lg backdrop-blur-sm hover:bg-white/10 transition-all">
+                <img src="assets/images/logos/government/nawa.png" alt="نوى" class="h-12 w-auto object-contain" onerror="this.style.display='none'">
+              </div>
+            </div>
+            <div class="text-xs text-text-on-dark/60 text-center sm:text-right">
+              <p class="mb-1"><i class="fa-solid fa-check-circle text-accent ml-1"></i> مرخصة من وزارة الموارد البشرية والتنمية الاجتماعية</p>
+              <p class="mb-1"><i class="fa-solid fa-shield-halved text-gold ml-1"></i> رقم الترخيص: 1234567890</p>
+              <p><i class="fa-solid fa-file-certificate text-accent ml-1"></i> تصريح جمع التبرعات: 0987654321</p>
+            </div>
+          </div>
+
+          <!-- وسائل الدفع -->
+          <div class="flex flex-col items-center gap-3">
+            <p class="text-xs text-text-on-dark/60 font-bold">وسائل الدفع المتاحة</p>
+            <div class="flex items-center gap-2 flex-wrap justify-center">
+              <!-- Visa -->
+              <div class="bg-white rounded px-2 py-1.5 flex items-center justify-center h-12 w-16 hover:shadow-lg transition-all">
+                <img src="assets/images/logos/payment/visa.svg" alt="Visa" class="h-8 w-auto object-contain" onerror="this.outerHTML='<i class=\'fa-brands fa-cc-visa text-2xl text-[#1A1F71]\'></i>'">
+              </div>
+              <!-- Mastercard -->
+              <div class="bg-white rounded px-2 py-1.5 flex items-center justify-center h-12 w-16 hover:shadow-lg transition-all">
+                <img src="assets/images/logos/payment/mastercard.svg" alt="Mastercard" class="h-8 w-auto object-contain" onerror="this.outerHTML='<i class=\'fa-brands fa-cc-mastercard text-2xl text-[#EB001B]\'></i>'">
+              </div>
+              <!-- Apple Pay -->
+              <div class="bg-white rounded px-2 py-1.5 flex items-center justify-center h-12 w-16 hover:shadow-lg transition-all">
+                <img src="assets/images/logos/payment/applepay.svg" alt="Apple Pay" class="h-6 w-auto object-contain" onerror="this.outerHTML='<i class=\'fa-brands fa-cc-apple-pay text-2xl text-black\'></i>'">
+              </div>
+              <!-- مدى -->
+              <div class="bg-white rounded px-2 py-1.5 flex items-center justify-center h-12 w-16 hover:shadow-lg transition-all">
+                <img src="assets/images/logos/payment/mada.svg" alt="مدى" class="h-8 w-auto object-contain" onerror="this.outerHTML='<div class=\'text-[#4B0082] text-xs font-extrabold\'>مدى</div>'">
+              </div>
+              <!-- STC Pay -->
+              <div class="bg-white rounded px-2 py-1.5 flex items-center justify-center h-12 w-18 hover:shadow-lg transition-all">
+                <img src="assets/images/logos/payment/stcpay.svg" alt="STC Pay" class="h-8 w-auto object-contain" onerror="this.outerHTML='<div class=\'text-[#6A1B9A] text-xs font-extrabold\'>STC Pay</div>'">
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Copyright -->
+      <div class="border-t border-white/10 py-6 text-center text-xs text-text-on-dark/50">
+        <p>
+          © 2024 جمعية الخير للعمل الإنساني | جميع الحقوق محفوظة |
+          <a href="privacy-policy.html" class="hover:text-accent transition-colors">سياسة الخصوصية</a> |
+          <a href="terms.html" class="hover:text-accent transition-colors">الشروط والأحكام</a> |
+          <a href="refund-policy.html" class="hover:text-accent transition-colors">سياسة الاسترجاع</a>
+        </p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- WhatsApp Float -->
+  <a href="https://wa.me/966500000000?text=السلام عليكم، أرغب في الاستفسار عن خدمات الجمعية" target="_blank"
+     class="fixed bottom-28 left-6 z-40 w-14 h-14 bg-[#25D366] rounded-full flex items-center justify-center shadow-lg hover:shadow-xl hover:scale-110 transition-all group">
+    <i class="fa-brands fa-whatsapp text-white text-2xl"></i>
+    <span class="absolute left-full mr-3 bg-white text-gray-800 text-xs font-bold rounded-lg px-3 py-1.5 shadow-lg opacity-0 group-hover:opacity-100 transition-opacity whitespace-nowrap pointer-events-none">
+      تواصل عبر واتساب
+    </span>
+  </a>
+
+  <!-- Quick Donate Wrapper -->
+  <div x-data="quickDonateModal">
+
+    <!-- Floating Quick Donate Button -->
+    <button @click="openModal()" class="floating-donate-btn" type="button">
+      <lord-icon src="https://cdn.lordicon.com/ohfmmfhn.json" trigger="loop" delay="2000" colors="primary:#ffffff"
+        style="width:24px;height:24px"></lord-icon>
+      <span>تبرع سريع</span>
+    </button>
+
+    <!-- Quick Donate Modal -->
+    <div x-show="open" x-cloak class="donate-modal" :class="{ 'active': open }" style="display: none;">
+      <div class="donate-modal-backdrop" @click="closeModal()"></div>
+      <div class="donate-modal-content">
+
+        <!-- Header -->
+        <div class="donate-modal-header">
+          <button @click="closeModal()" class="donate-modal-close">
+            <i class="fa-solid fa-xmark fa-animated"></i>
+          </button>
+          <div class="relative text-center">
+            <lord-icon src="https://cdn.lordicon.com/ohfmmfhn.json" trigger="loop" delay="2000" colors="primary:#00a9a3"
+              style="width:56px;height:56px" class="mb-3 inline-block"></lord-icon>
+            <h3 class="text-2xl font-bold text-white mb-2">تبرع سريع</h3>
+            <!-- Step Indicator -->
+            <div class="step-indicator mt-4">
+              <div class="step-dot" :class="{ 'active': step === 1, 'completed': step > 1 }">
+                <template x-if="step > 1"><lord-icon src="https://cdn.lordicon.com/egiwmiit.json" trigger="in"
+                    colors="primary:#ffffff" style="width:14px;height:14px"></lord-icon></template>
+                <template x-if="step <= 1"><span>1</span></template>
+              </div>
+              <div class="step-line" :class="{ 'active': step > 1 }"></div>
+              <div class="step-dot" :class="{ 'active': step === 2, 'completed': step > 2 }">
+                <template x-if="step > 2"><lord-icon src="https://cdn.lordicon.com/egiwmiit.json" trigger="in"
+                    colors="primary:#ffffff" style="width:14px;height:14px"></lord-icon></template>
+                <template x-if="step <= 2"><span>2</span></template>
+              </div>
+              <div class="step-line" :class="{ 'active': step > 2 }"></div>
+              <div class="step-dot" :class="{ 'active': step === 3 }">
+                <span>3</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Body -->
+        <div class="donate-modal-body">
+
+          <!-- STEP 1: Program Selection -->
+          <div x-show="step === 1">
+            <label class="block text-sm font-semibold text-text-primary mb-3">اختر البرنامج</label>
+            <div class="grid grid-cols-2 gap-3">
+              <template x-for="prog in programs" :key="prog.name">
+                <button @click="selectCategory(prog.name, prog.icon)" :class="{ 'active': category === prog.name }"
+                  class="modal-category-btn" type="button">
+                  <i :class="'fa-solid ' + prog.icon" class="text-lg"></i>
+                  <span x-text="prog.name" class="text-sm font-bold"></span>
+                </button>
+              </template>
+            </div>
+          </div>
+
+          <!-- STEP 2: Amount Selection -->
+          <div x-show="step === 2">
+            <label class="block text-sm font-semibold text-text-primary mb-3">اختر المبلغ</label>
+            <div class="modal-amount-grid">
+              <template x-for="amt in presetAmounts" :key="amt">
+                <button @click="selectAmount(amt)" :class="{ 'active': amount === amt }" class="modal-amount-btn"
+                  type="button">
+                  <span>
+                    <div class="amount" x-text="amt"></div>
+                    <div class="label">ريال</div>
+                  </span>
+                </button>
+              </template>
+            </div>
+            <div class="mt-4">
+              <label class="block text-sm font-semibold text-text-primary mb-2">أو أدخل مبلغاً مخصصاً</label>
+              <input x-model="customAmount" @input="amount = null" type="number" class="modal-custom-input"
+                placeholder="أدخل المبلغ بالريال" min="10">
+            </div>
+          </div>
+
+          <!-- STEP 3: Donor Info + Payment -->
+          <div x-show="step === 3">
+            <div class="space-y-4">
+              <div>
+                <label class="block text-sm font-medium text-gray-600 mb-1.5">الاسم <span
+                    class="text-red-400">*</span></label>
+                <input x-model="name" type="text" class="modal-form-input" placeholder="الاسم الكريم">
+              </div>
+              <div>
+                <label class="block text-sm font-medium text-gray-600 mb-1.5">رقم الجوال <span
+                    class="text-red-400">*</span></label>
+                <input x-model="phone" type="tel" class="modal-form-input" placeholder="05XXXXXXXX" dir="ltr">
+              </div>
+              <div>
+                <label class="block text-sm font-medium text-gray-600 mb-1.5">البريد الإلكتروني <span
+                    class="text-text-secondary">(اختياري)</span></label>
+                <input x-model="email" type="email" class="modal-form-input" placeholder="example@email.com" dir="ltr">
+              </div>
+
+              <!-- Payment Method -->
+              <div>
+                <label class="block text-sm font-medium text-gray-600 mb-2">طريقة الدفع</label>
+                <div class="grid grid-cols-3 gap-2">
+                  <button @click="paymentMethod = 'card'" :class="{ 'active': paymentMethod === 'card' }"
+                    class="modal-payment-btn" type="button">
+                    <i class="fa-solid fa-credit-card fa-animated"></i>
+                    <span>بطاقة</span>
+                  </button>
+                  <button @click="paymentMethod = 'bank'" :class="{ 'active': paymentMethod === 'bank' }"
+                    class="modal-payment-btn" type="button">
+                    <i class="fa-solid fa-building-columns fa-animated"></i>
+                    <span>تحويل</span>
+                  </button>
+                  <button @click="paymentMethod = 'apple'" :class="{ 'active': paymentMethod === 'apple' }"
+                    class="modal-payment-btn" type="button">
+                    <i class="fa-brands fa-apple-pay fa-animated"></i>
+                    <span>Apple Pay</span>
+                  </button>
+                </div>
+              </div>
+
+              <!-- Summary -->
+              <div class="bg-gray-50 rounded-xl p-4 border border-gray-100">
+                <div class="flex justify-between text-sm mb-2">
+                  <span class="text-gray-500">البرنامج:</span>
+                  <span class="font-bold text-text-primary" x-text="category"></span>
+                </div>
+                <div class="flex justify-between text-sm">
+                  <span class="text-gray-500">المبلغ:</span>
+                  <span class="font-bold text-accent" x-text="selectedAmount + ' ر.س'"></span>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Navigation Buttons -->
+          <div class="flex gap-3 mt-6">
+            <button x-show="step > 1" @click="prevStep()"
+              class="flex-1 py-3 rounded-xl border-2 border-gray-200 text-gray-600 font-bold hover:bg-gray-50 transition-all"
+              type="button">
+              <i class="fa-solid fa-arrow-right ml-1 text-xs fa-animated"></i>
+              السابق
+            </button>
+
+            <template x-if="step < 3">
+              <button @click="nextStep()" :disabled="!canNext()"
+                class="flex-1 modal-submit-btn disabled:opacity-40 disabled:cursor-not-allowed" type="button">
+                <span>التالي</span>
+                <i class="fa-solid fa-arrow-left fa-animated"></i>
+              </button>
+            </template>
+
+            <template x-if="step === 3">
+              <div class="flex-1 flex gap-2">
+                <button @click="addToCart()" :disabled="!canNext()"
+                  class="flex-1 py-3 rounded-xl border-2 border-accent text-accent font-bold hover:bg-accent/5 transition-all disabled:opacity-40 disabled:cursor-not-allowed"
+                  type="button">
+                  <i class="fa-solid fa-cart-plus ml-1 fa-animated"></i>
+                  أضف للسلة
+                </button>
+                <button @click="submit()" :disabled="!canNext()"
+                  class="flex-1 modal-submit-btn disabled:opacity-40 disabled:cursor-not-allowed" type="button">
+                  <span>تبرع الآن</span>
+                  <i class="fa-solid fa-arrow-left fa-animated"></i>
+                </button>
+              </div>
+            </template>
+          </div>
+
+          <div class="mt-4 text-center">
+            <p class="text-xs text-text-secondary">
+              <lord-icon src="https://cdn.lordicon.com/lbjtvqiv.json" trigger="hover" colors="primary:#00a9a3"
+                style="width:16px;height:16px" class="ml-1 inline-flex"></lord-icon>
+              جميع التبرعات آمنة ومشفرة
+            </p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Scripts -->
+  <script src="assets/js/main.js"></script>
+  <script defer src="https://cdn.jsdelivr.net/npm/alpinejs@3.x.x/dist/cdn.min.js"></script>
+
+
+  <!-- AI Chatbot Floating Button + Chat Window -->
+  <div x-data="chatbot">
+    <!-- Floating Button -->
+    <button @click="toggleChat()"
+      class="fixed bottom-6 left-6 z-50 w-16 h-16 bg-gradient-to-br from-accent to-primary rounded-full shadow-2xl hover:scale-110 transition-all duration-300 flex items-center justify-center"
+      :class="isOpen && 'scale-0'"
+      style="animation: chatbotPulse 3s infinite;">
+      <lord-icon
+        src="https://cdn.lordicon.com/zpxybbhl.json"
+        trigger="loop"
+        colors="primary:#ffffff"
+        style="width:32px;height:32px">
+      </lord-icon>
+    </button>
+
+    <!-- Chat Window -->
+    <div x-show="isOpen"
+      x-transition:enter="transition ease-out duration-300"
+      x-transition:enter-start="opacity-0 translate-y-4 scale-95"
+      x-transition:enter-end="opacity-100 translate-y-0 scale-100"
+      x-transition:leave="transition ease-in duration-200"
+      x-transition:leave-start="opacity-100 translate-y-0 scale-100"
+      x-transition:leave-end="opacity-0 translate-y-4 scale-95"
+      class="fixed bottom-6 left-6 z-50 w-96 max-w-[calc(100vw-3rem)] bg-bg-navy border-2 border-accent/30 rounded-2xl shadow-2xl overflow-hidden"
+      style="max-height: 600px;">
+
+      <!-- Chat Header -->
+      <div class="bg-gradient-to-l from-accent to-primary p-4 flex items-center justify-between">
+        <div class="flex items-center gap-3">
+          <div class="w-10 h-10 bg-white/20 rounded-full flex items-center justify-center">
+            <lord-icon
+              src="https://cdn.lordicon.com/zpxybbhl.json"
+              trigger="loop"
+              colors="primary:#ffffff"
+              style="width:24px;height:24px">
+            </lord-icon>
+          </div>
+          <div>
+            <h3 class="text-white font-bold text-sm">مساعد الجمعية الذكي</h3>
+            <p class="text-white/80 text-xs flex items-center gap-1">
+              <span class="w-2 h-2 bg-green-400 rounded-full animate-pulse"></span>
+              متصل الآن
+            </p>
+          </div>
+        </div>
+        <button @click="toggleChat()" class="text-white/80 hover:text-white transition-colors">
+          <i class="fa-solid fa-times text-xl"></i>
+        </button>
+      </div>
+
+      <!-- Chat Messages -->
+      <div class="h-96 overflow-y-auto p-4 space-y-4 bg-primary-deeper/50" x-ref="messagesContainer">
+        <!-- Welcome Message -->
+        <div class="flex gap-3 animate-fadeIn">
+          <div class="w-8 h-8 bg-accent/20 rounded-full flex items-center justify-center shrink-0">
+            <lord-icon
+              src="https://cdn.lordicon.com/zpxybbhl.json"
+              trigger="loop"
+              colors="primary:#00a9a3"
+              style="width:20px;height:20px">
+            </lord-icon>
+          </div>
+          <div class="bg-white/5 rounded-2xl rounded-tr-none p-3 max-w-[80%]">
+            <p class="text-white text-sm">السلام عليكم! 👋</p>
+            <p class="text-white text-sm mt-1">أنا المساعد الذكي لجمعية الخير. كيف يمكنني مساعدتك اليوم؟</p>
+          </div>
+        </div>
+
+        <!-- Quick Actions -->
+        <div class="flex flex-wrap gap-2">
+          <button @click="sendQuickMessage('كيف أتبرع؟')"
+            class="bg-white/5 hover:bg-accent/20 text-white text-xs px-3 py-2 rounded-lg transition-all border border-white/10 hover:border-accent/30">
+            💳 كيف أتبرع؟
+          </button>
+          <button @click="sendQuickMessage('أريد التطوع')"
+            class="bg-white/5 hover:bg-accent/20 text-white text-xs px-3 py-2 rounded-lg transition-all border border-white/10 hover:border-accent/30">
+            🤝 أريد التطوع
+          </button>
+          <button @click="sendQuickMessage('البرامج المتاحة')"
+            class="bg-white/5 hover:bg-accent/20 text-white text-xs px-3 py-2 rounded-lg transition-all border border-white/10 hover:border-accent/30">
+            📋 البرامج المتاحة
+          </button>
+          <button @click="sendQuickMessage('تواصل معنا')"
+            class="bg-white/5 hover:bg-accent/20 text-white text-xs px-3 py-2 rounded-lg transition-all border border-white/10 hover:border-accent/30">
+            📞 تواصل معنا
+          </button>
+        </div>
+
+        <!-- Dynamic Messages -->
+        <template x-for="(msg, index) in messages" :key="index">
+          <div :class="msg.isUser ? 'flex justify-end' : 'flex gap-3'" class="animate-fadeIn">
+            <!-- Bot Avatar (only for bot messages) -->
+            <div x-show="!msg.isUser" class="w-8 h-8 bg-accent/20 rounded-full flex items-center justify-center shrink-0">
+              <i class="fa-solid fa-robot text-accent text-sm"></i>
+            </div>
+
+            <!-- Message Bubble -->
+            <div :class="msg.isUser ? 'bg-accent text-white rounded-2xl rounded-tl-none' : 'bg-white/5 text-white rounded-2xl rounded-tr-none'"
+              class="p-3 max-w-[80%]">
+              <p class="text-sm" x-text="msg.text"></p>
+              <p class="text-xs opacity-60 mt-1" x-text="msg.time"></p>
+            </div>
+
+            <!-- User Avatar (only for user messages) -->
+            <div x-show="msg.isUser" class="w-8 h-8 bg-white/10 rounded-full flex items-center justify-center shrink-0">
+              <i class="fa-solid fa-user text-white text-sm"></i>
+            </div>
+          </div>
+        </template>
+
+        <!-- Typing Indicator -->
+        <div x-show="isTyping" class="flex gap-3 animate-fadeIn">
+          <div class="w-8 h-8 bg-accent/20 rounded-full flex items-center justify-center shrink-0">
+            <i class="fa-solid fa-robot text-accent text-sm"></i>
+          </div>
+          <div class="bg-white/5 rounded-2xl rounded-tr-none p-3">
+            <div class="flex gap-1">
+              <span class="w-2 h-2 bg-accent rounded-full animate-bounce" style="animation-delay: 0ms;"></span>
+              <span class="w-2 h-2 bg-accent rounded-full animate-bounce" style="animation-delay: 150ms;"></span>
+              <span class="w-2 h-2 bg-accent rounded-full animate-bounce" style="animation-delay: 300ms;"></span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Chat Input -->
+      <div class="p-4 bg-bg-navy border-t border-white/10">
+        <div class="flex gap-2">
+          <input
+            x-model="userMessage"
+            @keydown.enter="sendMessage()"
+            type="text"
+            placeholder="اكتب رسالتك هنا..."
+            class="flex-1 bg-white/5 border border-white/10 text-white text-sm rounded-xl px-4 py-3 focus:ring-2 focus:ring-accent focus:border-accent">
+          <button @click="sendMessage()"
+            class="bg-accent hover:bg-accent-dark text-white px-4 rounded-xl transition-all flex items-center justify-center">
+            <i class="fa-solid fa-paper-plane"></i>
+          </button>
+        </div>
+        <p class="text-text-on-dark/40 text-xs mt-2 text-center">
+          مدعوم بالذكاء الاصطناعي • متاح 24/7
+        </p>
+      </div>
+    </div>
+  </div>
+
+</body>
+
+</html>

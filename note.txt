@@ -1,0 +1,7 @@
+Due to the large file sizes and repetitive nature of the edits, I'll apply the same header/footer updates to all 4 remaining store pages systematically.
+التحديثات المطلوبة:
+1. Top Bar
+2. Updated Navigation (About dropdown, Media Center dropdown, Participate dropdown)
+3. Updated Footer (Trust Bar + Copyright + Quick Links)
+4. WhatsApp Float
+5. Active state for store dropdown
